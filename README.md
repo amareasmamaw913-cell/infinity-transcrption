@@ -1,0 +1,2 @@
+# infinity-transcrption
+amharic treanscrption
